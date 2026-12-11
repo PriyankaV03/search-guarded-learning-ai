@@ -28,7 +28,6 @@ Run everything from this folder, inside the project's `.venv`. The six DQNs used
 | `models/` | Trained DQNs (`dqn_v0_*` = plain, `dqn_t3_*` = shield-trained; `_r1`, `_r2` = runs 1 and 2) |
 | `logs/` | Training logs (rewards per episode, shield overrides) |
 | `results/` | All results; `results/test/` = final test, `results/validation/` = validation, `results/demo/` = GIFs |
-| `docs/notes/` | Development notes, version list and bug notes |
 
 ## Order the project was run in
 
