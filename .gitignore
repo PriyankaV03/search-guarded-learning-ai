@@ -1,0 +1,16 @@
+# Python virtual environment (reinstall with: pip install -r requirements.txt)
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor and system files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini

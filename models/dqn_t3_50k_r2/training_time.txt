@@ -1,0 +1,1 @@
+0.8169 hours for 50000 steps with 4 simulators, seed 12000

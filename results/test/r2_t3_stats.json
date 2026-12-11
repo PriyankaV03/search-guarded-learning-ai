@@ -1,0 +1,12 @@
+{
+ "decisions": 11925,
+ "overrides": 539,
+ "reasons": {
+  "accepted": 10937,
+  "trap+fallback": 474,
+  "trap": 418,
+  "unsafe_now": 74,
+  "unsafe_now+fallback": 22
+ },
+ "minutes": 54.2
+}

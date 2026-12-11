@@ -1,0 +1,7 @@
+Agent,"Crashes, mean of 3 runs","Crashes, lowest run","Crashes, highest run",Mean distance (m),Mean speed (m/s),Mean reward,"A* changed the action, mean (%)"
+DQN alone,27.33,25,32,1014.9,29.06,33.06,
+T1 (Rule B),4.0,4,4,1054.41,27.04,34.76,30.47
+T1a (Rule A),56.0,47,61,721.03,27.0,23.61,21.7
+T2 (Q-masking),3.67,3,4,1030.75,26.42,34.33,35.97
+"T3 (+A*, Rule B)",2.0,1,3,1080.48,27.38,35.54,3.57
+T3 alone,12.33,6,20,1043.64,27.7,34.22,

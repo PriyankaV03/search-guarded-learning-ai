@@ -1,0 +1,21 @@
+seed,crash_step,kind,partner_found_by,last_action,decided_by,partner_dx_before,partner_lane_before,partner_lane_now,our_lane_before,our_speed_before,partner_speed_before
+600,30,during our lane change,crashed flag,LEFT,A* plan,-2.8,1,1,2,25.0,20.8
+613,26,during our lane change,crashed flag,RIGHT,A* plan,-0.5,3,3,2,30.0,22.2
+616,19,during our lane change,crashed flag,LEFT,A* plan,-2.4,1,1,2,25.9,22.0
+617,27,during our lane change,crashed flag,RIGHT,A* plan,-2.7,1,1,0,24.9,21.1
+630,26,during our lane change,crashed flag,RIGHT,A* plan,-0.9,1,1,0,25.1,20.7
+635,20,during our lane change,crashed flag,RIGHT,A* plan,-0.1,1,1,0,30.0,20.9
+642,13,during our lane change,crashed flag,RIGHT,A* plan,-2.4,1,1,0,25.1,20.1
+645,34,during our lane change,crashed flag,RIGHT,A* plan,-2.1,1,1,0,24.9,20.1
+654,27,during our lane change,crashed flag,RIGHT,A* plan,-2.0,2,2,1,25.9,21.1
+659,3,both changing lanes,crashed flag,LEFT,A* plan,5.4,1,2,3,29.9,19.0
+663,5,we hit the car ahead,crashed flag,SLOWER,fallback (nothing safe),5.5,2,2,2,25.9,20.0
+667,37,during our lane change,crashed flag,RIGHT,A* plan,-2.4,1,1,0,24.9,20.3
+668,30,during our lane change,crashed flag,RIGHT,A* plan,-3.0,1,1,0,24.9,21.0
+669,22,during our lane change,crashed flag,RIGHT,A* plan,-0.3,1,1,0,24.9,19.7
+671,4,we hit the car ahead,crashed flag,SLOWER,fallback (nothing safe),5.3,0,0,0,25.8,21.5
+673,21,during our lane change,crashed flag,RIGHT,A* plan,-0.1,1,1,0,29.3,21.4
+677,22,during our lane change,crashed flag,LEFT,A* plan,-1.2,1,1,2,25.1,19.5
+679,22,during our lane change,crashed flag,LEFT,A* plan,-1.5,1,1,2,24.1,21.0
+697,38,during our lane change,crashed flag,RIGHT,A* plan,-3.1,1,1,0,24.9,21.3
+699,39,during our lane change,crashed flag,RIGHT,A* plan,-2.0,3,3,2,25.1,20.8

@@ -1,0 +1,14 @@
+{
+ "decisions": 11783,
+ "overrides": 4469,
+ "reasons": {
+  "rank1": 7290,
+  "rank2": 2581,
+  "fallback": 817,
+  "rank4": 480,
+  "rank3": 463,
+  "rank5": 152
+ },
+ "not_rank1": 4493,
+ "minutes": 82.0
+}

@@ -1,0 +1,5 @@
+seed,crash_step,kind,partner_found_by,last_action,decided_by,partner_dx_before,partner_lane_before,partner_lane_now,our_lane_before,our_speed_before,partner_speed_before
+659,3,both changing lanes,crashed flag,LEFT,A* plan,5.4,1,2,3,29.9,19.0
+663,5,we hit the car ahead,crashed flag,SLOWER,fallback (nothing safe),5.5,2,2,2,25.9,20.0
+671,4,we hit the car ahead,crashed flag,SLOWER,fallback (nothing safe),5.3,0,0,0,25.8,21.5
+680,15,we hit the car ahead,crashed flag,SLOWER,fallback (nothing safe),5.6,3,3,3,20.0,18.1

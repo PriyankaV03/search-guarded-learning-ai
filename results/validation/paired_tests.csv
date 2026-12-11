@@ -1,0 +1,28 @@
+Agent A,Agent B,Training run,Both crashed,Only A crashed,Only B crashed,Neither crashed,McNemar p (two-sided)
+DQN alone,T3 alone,0,5,27,15,53,0.0884
+DQN alone,T3 alone,1,2,23,4,71,0.0003
+DQN alone,T3 alone,2,3,22,8,67,0.0161
+DQN alone,T3 alone,pooled,10,72,27,191,0.0
+T1 (Rule B),"T3 (+A*, Rule B)",0,0,4,1,95,0.375
+T1 (Rule B),"T3 (+A*, Rule B)",1,2,2,1,95,1.0
+T1 (Rule B),"T3 (+A*, Rule B)",2,1,3,1,95,0.625
+T1 (Rule B),"T3 (+A*, Rule B)",pooled,3,9,3,285,0.146
+T2 (Q-masking),"T3 (+A*, Rule B)",0,0,3,1,96,0.625
+T2 (Q-masking),"T3 (+A*, Rule B)",1,2,2,1,95,1.0
+T2 (Q-masking),"T3 (+A*, Rule B)",2,1,3,1,95,0.625
+T2 (Q-masking),"T3 (+A*, Rule B)",pooled,3,8,3,286,0.2266
+T1 (Rule B),T2 (Q-masking),0,3,1,0,96,1.0
+T1 (Rule B),T2 (Q-masking),1,4,0,0,96,1.0
+T1 (Rule B),T2 (Q-masking),2,4,0,0,96,1.0
+T1 (Rule B),T2 (Q-masking),pooled,11,1,0,288,1.0
+T1a (Rule A),T1 (Rule B),0,3,44,1,52,0.0
+T1a (Rule A),T1 (Rule B),1,3,58,1,38,0.0
+T1a (Rule A),T1 (Rule B),2,3,57,1,39,0.0
+T1a (Rule A),T1 (Rule B),pooled,9,159,3,129,0.0
+DQN alone,T1 (Rule B),0,2,30,2,66,0.0
+DQN alone,T1 (Rule B),1,0,25,4,71,0.0001
+DQN alone,T1 (Rule B),2,0,25,4,71,0.0001
+DQN alone,T1 (Rule B),pooled,2,80,10,208,0.0
+A*,"T3 (+A*, Rule B)",0,1,1,0,98,1.0
+A*,"T3 (+A*, Rule B)",1,2,0,1,97,1.0
+A*,"T3 (+A*, Rule B)",2,1,1,1,97,1.0
